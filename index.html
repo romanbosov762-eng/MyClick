@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyClick.com</title>
+
+<style>
+body {
+  margin: 0;
+  background: #171717;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 60px;
+  font-size: 32px;
+}
+
+#score {
+  font-size: 55px;
+  margin: 40px;
+}
+
+#click {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: none;
+  background: white;
+  color: black;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+#click:active {
+  transform: scale(0.94);
+}
+
+p {
+  color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<h1>MyClick.com</h1>
+
+<p>твой счёт:</p>
+
+<div id="score">0</div>
+
+<button id="click">CLICK!</button>
+
+<p>нажимай и зарабатывай очки</p>
+
+<script>
+let score = 0;
+
+document.getElementById("click").onclick = function() {
+  score++;
+  document.getElementById("score").textContent = score;
+};
+</script>
+
+</body>
+</html>
